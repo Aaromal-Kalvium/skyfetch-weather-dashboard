@@ -36,6 +36,56 @@ h1 {
     font-size: 1rem;
 }
 
+.search {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#city-input {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    width: 100%;
+    max-width: 300px;
+    font-size: 1rem;
+    outline: none;
+    transition: box-shadow 0.15s, border-color 0.15s;
+}
+
+#city-input:focus {
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.12);
+    border-color: #667eea;
+}
+
+#search-btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.12s ease;
+}
+
+#search-btn:hover {
+    transform: translateY(-2px);
+    background: #5563d6;
+}
+
+#search-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#error-message {
+    color: #b00020;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
 #weather-display {
     margin-top: 30px;
 }
@@ -54,6 +104,7 @@ h1 {
         opacity: 0;
         transform: translateY(10px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -83,4 +134,21 @@ h1 {
 .weather-icon {
     width: 100px;
     height: 100px;
+}
+
+/* Loading spinner */
+.spinner {
+    width: 48px;
+    height: 48px;
+    border: 5px solid rgba(0, 0, 0, 0.08);
+    border-top-color: #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
 }

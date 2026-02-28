@@ -11,6 +11,13 @@
         <h1>🌤️ SkyFetch</h1>
         <p class="tagline">Your Personal Weather Dashboard</p>
         
+        <form id="search-form" class="search" role="search" aria-label="Search city">
+            <input id="city-input" type="text" placeholder="Enter city name (e.g. New York)" aria-label="City name">
+            <button id="search-btn" type="submit">Search</button>
+        </form>
+
+        <div id="error-message" aria-live="polite"></div>
+
         <div id="weather-display">
             <p class="loading">Loading weather data...</p>
         </div>
