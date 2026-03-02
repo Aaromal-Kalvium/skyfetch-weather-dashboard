@@ -152,3 +152,70 @@ h1 {
         transform: rotate(360deg);
     }
 }
+
+/* Forecast styles */
+.forecast-section h3 {
+    margin-top: 10px;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.forecast-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.forecast-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12);
+}
+
+.forecast-day {
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.forecast-icon {
+    width: 64px;
+    height: 64px;
+}
+
+.forecast-temp {
+    font-size: 1.2rem;
+    color: #667eea;
+    margin-top: 6px;
+    font-weight: 700;
+}
+
+.forecast-desc {
+    font-size: 0.92rem;
+    color: #555;
+    text-transform: capitalize;
+    margin-top: 6px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 24px;
+    }
+
+    .temperature {
+        font-size: 2.5rem;
+    }
+
+    .forecast-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
