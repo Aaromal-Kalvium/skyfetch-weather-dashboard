@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyFetch - Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🌤️ SkyFetch</h1>
+        <p class="subtitle">Real-time Weather Dashboard</p>
+      </header>
+
+      <!-- Search Section -->
+      <div id="search-section" class="search-section">
+        <input
+          type="text"
+          id="city-input"
+          class="city-input"
+          placeholder="Enter city name..."
+          autocomplete="off"
+        />
+        <button id="search-btn" class="search-btn">Search</button>
+      </div>
+
+      <!-- Recent Searches Section -->
+      <div id="recent-searches-section" class="recent-searches-section">
+        <div class="recent-searches-header">
+          <h4>Recent Searches</h4>
+          <button id="clear-history-btn" class="clear-history-btn">
+            Clear
+          </button>
+        </div>
+        <div
+          id="recent-searches-container"
+          class="recent-searches-container"
+        ></div>
+      </div>
+
+      <!-- Weather Display Section -->
+      <div id="weather-display" class="weather-display">
+        <div class="welcome-message">
+          <div class="welcome-emoji">🌍</div>
+          <h2>Welcome to SkyFetch</h2>
+          <p>Search for a city to get started</p>
+          <p class="examples">Try: London, Paris, Tokyo, New York, Sydney</p>
+        </div>
+      </div>
+
+      <!-- Forecast Section -->
+      <div id="forecast-display" class="forecast-display"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
